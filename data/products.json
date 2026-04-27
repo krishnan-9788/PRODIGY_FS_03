@@ -1,0 +1,106 @@
+[
+  {
+    "id": 1,
+    "name": "Lumina Smart Watch",
+    "description": "Premium smart watch with health tracking, GPS, and high-fidelity OLED display. Battery lasts up to 7 days on a single charge.",
+    "price": 199.99,
+    "category": "Electronics",
+    "image": "images/product1.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Aether Noise Cancelling Headphones",
+    "description": "Immerse yourself in pure sound with active noise cancellation and 40-hour battery life. Ergonomic design for all-day comfort.",
+    "price": 249.50,
+    "category": "Electronics",
+    "image": "images/product2.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Terra Cotton Canvas Tote",
+    "description": "Sustainable and stylish cotton tote bag perfect for daily errands or beach trips. Reinforced stitching for durability.",
+    "price": 25.00,
+    "category": "Accessories",
+    "image": "images/product3.jpg"
+  },
+  {
+    "id": 4,
+    "name": "Obsidian Mechanical Keyboard",
+    "description": "High-performance mechanical keyboard with RGB lighting and programmable keys. Tactile switches for the ultimate typing experience.",
+    "price": 120.00,
+    "category": "Electronics",
+    "image": "images/product4.jpg"
+  },
+  {
+    "id": 5,
+    "name": "Prism Glass Water Bottle",
+    "description": "Eco-friendly borosilicate glass bottle with a protective silicone sleeve. Leak-proof bamboo lid and stunning gradient design.",
+    "price": 32.99,
+    "category": "Lifestyle",
+    "image": "images/product5.jpg"
+  },
+  {
+    "id": 6,
+    "name": "Velvet Horizon Scented Candle",
+    "description": "Hand-poured soy wax candle with notes of sandalwood, bergamot, and vanilla. 60-hour burn time in a beautiful matte glass jar.",
+    "price": 18.50,
+    "category": "Lifestyle",
+    "image": "images/product6.jpg"
+  },
+  {
+    "id": 7,
+    "name": "Nebula Holographic Mouse",
+    "description": "State-of-the-art gaming mouse with a unique holographic finish. Ultra-responsive sensor and customizable RGB lighting for a truly galactic experience.",
+    "price": 85.00,
+    "category": "Electronics",
+    "image": "images/product7.jpg"
+  },
+  {
+    "id": 8,
+    "name": "Astro Zen Garden",
+    "description": "A meditative Zen garden with glow-in-the-dark sand and obsidian stones. Perfect for futuristic desktop relaxation.",
+    "price": 45.00,
+    "category": "Home Decor",
+    "image": "images/product8.jpg"
+  },
+  {
+    "id": 9,
+    "name": "Solaris Drone",
+    "description": "Ultra-lightweight drone with 4K camera and solar-assist battery. High-speed maneuverability for professional creators.",
+    "price": 599.00,
+    "category": "Electronics",
+    "image": "images/product9.jpg"
+  },
+  {
+    "id": 10,
+    "name": "Vertex Leather Boots",
+    "description": "Premium waterproof leather boots with a modern geometric sole. Built for both urban exploration and rugged terrain.",
+    "price": 180.00,
+    "category": "Fashion",
+    "image": "images/product10.jpg"
+  },
+  {
+    "id": 11,
+    "name": "Pulsar Desk Lamp",
+    "description": "Minimalist LED desk lamp with touch-controlled intensity and color temperature. Inspired by stellar light patterns.",
+    "price": 65.00,
+    "category": "Lifestyle",
+    "image": "images/product11.jpg"
+  },
+  {
+    "id": 12,
+    "name": "Sonic Wireless Earbuds",
+    "description": "Next-gen earbuds with spatial audio and biometric health tracking. Crystal clear sound with zero latency.",
+    "price": 129.99,
+    "category": "Electronics",
+    "image": "images/product12.jpg"
+  },
+  {
+    "id": 13,
+    "name": "Titanium Travel Mug",
+    "description": "Indestructible titanium travel mug with triple-wall insulation. Keeps beverages at the perfect temperature for 12 hours.",
+    "price": 42.50,
+    "category": "Lifestyle",
+    "image": "images/product13.jpg"
+  }
+]

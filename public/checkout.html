@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout | Lumina</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav>
+        <a href="index.html" class="logo">LUMINA</a>
+        <div class="nav-links">
+            <a href="index.html">Shop</a>
+            <a href="cart.html" class="cart-icon">
+                Cart
+                <span class="cart-count">0</span>
+            </a>
+        </div>
+    </nav>
+
+    <main class="cart-container">
+        <h2 style="font-size: 2.5rem; margin-bottom: 2rem;">Checkout</h2>
+        
+        <div class="checkout-grid">
+            <section>
+                <form id="checkout-form">
+                    <h3 style="margin-bottom: 1.5rem;">Shipping Information</h3>
+                    <div class="form-group">
+                        <label for="name">Full Name</label>
+                        <input type="text" id="name" name="name" class="form-input" required placeholder="John Doe">
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" name="email" class="form-input" required placeholder="john@example.com">
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Phone Number</label>
+                        <input type="tel" id="phone" name="phone" class="form-input" required placeholder="+1 (555) 000-0000">
+                    </div>
+                    <div class="form-group">
+                        <label for="address">Shipping Address</label>
+                        <textarea id="address" name="address" class="form-input" rows="4" required placeholder="123 Modern Ave, Digital City"></textarea>
+                    </div>
+                    <button type="submit" class="checkout-btn" style="width: 100%;">Place Order</button>
+                </form>
+            </section>
+
+            <aside>
+                <div style="background: var(--card-bg); padding: 2rem; border-radius: 20px; border: 1px solid var(--glass-border); position: sticky; top: 120px;">
+                    <h3 style="margin-bottom: 1.5rem;">Order Summary</h3>
+                    <div id="order-summary">
+                        <!-- Order summary will be rendered here -->
+                    </div>
+                </div>
+            </aside>
+        </div>
+    </main>
+
+    <footer style="padding: 4rem 5%; text-align: center; border-top: 1px solid var(--glass-border); color: var(--text-muted);">
+        <p>&copy; 2024 Lumina Local Store. All rights reserved.</p>
+    </footer>
+
+    <script src="js/cart.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>

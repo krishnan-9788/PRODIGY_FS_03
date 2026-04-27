@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lumina | Premium Local Store</title>
+    <meta name="description" content="Browse our curated collection of premium local products. High quality, sustainably sourced, and delivered to your door.">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav>
+        <a href="index.html" class="logo">LUMINA</a>
+        <div class="nav-links">
+            <a href="index.html">Shop</a>
+            <a href="cart.html" class="cart-icon">
+                Cart
+                <span class="cart-count">0</span>
+            </a>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <h1>Essential <span style="background: var(--accent-gradient); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">Quality.</span></h1>
+        <p>A curated collection of minimalist essentials and premium local crafts designed for the modern lifestyle.</p>
+    </header>
+
+    <div class="controls">
+        <input type="text" id="search-input" class="search-box" placeholder="Search products...">
+        <div id="filters" class="nav-links">
+            <!-- Categories will be rendered here -->
+        </div>
+    </div>
+
+    <main id="products-grid" class="products-grid">
+        <!-- Products will be rendered here -->
+    </main>
+
+    <footer style="padding: 4rem 5%; text-align: center; border-top: 1px solid var(--glass-border); color: var(--text-muted);">
+        <p>&copy; 2024 Lumina Local Store. All rights reserved.</p>
+    </footer>
+
+    <script src="js/cart.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Cart | Lumina</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav>
+        <a href="index.html" class="logo">LUMINA</a>
+        <div class="nav-links">
+            <a href="index.html">Shop</a>
+            <a href="cart.html" class="cart-icon">
+                Cart
+                <span class="cart-count">0</span>
+            </a>
+        </div>
+    </nav>
+
+    <main class="cart-container">
+        <h2 style="font-size: 2.5rem; margin-bottom: 2rem;">Your Cart</h2>
+        
+        <div id="cart-items">
+            <!-- Cart items will be rendered here -->
+        </div>
+
+        <div class="cart-total-section">
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1rem;">
+                <span style="color: var(--text-muted); font-size: 1.25rem;">Total</span>
+                <span id="cart-total" style="font-size: 2.5rem; font-weight: 800;">$0.00</span>
+            </div>
+            <a href="checkout.html" class="checkout-btn">Proceed to Checkout</a>
+        </div>
+    </main>
+
+    <footer style="padding: 4rem 5%; text-align: center; border-top: 1px solid var(--glass-border); color: var(--text-muted);">
+        <p>&copy; 2024 Lumina Local Store. All rights reserved.</p>
+    </footer>
+
+    <script src="js/cart.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
